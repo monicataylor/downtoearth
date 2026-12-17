@@ -157,7 +157,7 @@ section{scroll-margin-top:72px}
 .rev.feature footer i{background:rgba(255,255,255,.18);color:#fff}
 
 /* BOOKING */
-.booking-bar{display:grid;grid-template-columns:1fr 1fr 1fr 1fr auto;gap:28px;align-items:end;margin-top:8px}
+.booking-bar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;align-items:end;margin-top:8px}
 .field label{display:block;font-size:12px;color:var(--ink-2);margin-bottom:6px;letter-spacing:.02em}
 .field .ctl{display:flex;align-items:center;gap:10px;border-bottom:1.5px solid var(--line);padding:8px 0;transition:border-color .2s}
 .field .ctl:focus-within{border-color:var(--sky-500)}
@@ -262,6 +262,35 @@ section{scroll-margin-top:72px}
 .price-card.feature b{color:#fff}
 .price-note{margin:0;font-size:15px}
 @media (max-width:860px){.price-grid{grid-template-columns:1fr}}
+
+/* FIT */
+.fit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.fit-card{border-radius:var(--radius);padding:clamp(26px,3vw,40px);border:1px solid var(--line)}
+.fit-card h3{font:400 clamp(22px,2.2vw,28px)/1.2 var(--head);text-transform:uppercase;margin-bottom:18px}
+.fit-card ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.fit-card li{position:relative;padding-left:30px;font-size:15px}
+.fit-card li::before{position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font:600 12px/20px var(--body);text-align:center}
+.fit-card.yes{background:var(--sky-700);border-color:var(--sky-700);color:#fff}
+.fit-card.yes li::before{content:"✓";background:rgba(255,255,255,.2);color:#fff}
+.fit-card.no{background:var(--mist)}
+.fit-card.no li{color:var(--ink-2)}
+.fit-card.no li::before{content:"✕";background:#fff;color:var(--ink-2);box-shadow:0 0 0 1px var(--line)}
+/* DIRECT */
+.direct{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.direct div{background:#fff;border:1px dashed var(--sky-300);border-radius:var(--radius);padding:22px 26px;display:flex;flex-direction:column;gap:6px}
+.direct b{font:500 19px/1.3 var(--head);color:var(--sky-700)}
+.direct span{font-size:15px;color:var(--ink-2)}
+/* REVIEWS EXTRA */
+.rev-grid.q3{grid-template-columns:repeat(3,1fr);margin-top:24px}
+.rev-grid.q3 .rev p{font-size:16px;color:var(--ink);padding-right:30px}
+.rev-cta{margin:28px 0 0;font-size:15px;color:var(--ink-2)}
+.rev-cta a{color:var(--sky-700);font-weight:500}
+/* FORM EXTRA */
+.check{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--ink-2);grid-column:span 2;cursor:pointer}
+.check input{width:18px;height:18px;accent-color:var(--sky-700)}
+.booking-bar .btn{grid-column:span 2}
+@media (max-width:860px){.fit-grid,.direct{grid-template-columns:1fr}.rev-grid.q3{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.rev-grid.q3{grid-template-columns:1fr}.check,.booking-bar .btn{grid-column:auto}}
 /* PHOTO PLACEHOLDERS (shown until real photos are added to /img) */
 .ph-empty{background:linear-gradient(145deg,#DDE3CA 0%,#B9C79B 55%,#7E9B57 100%)!important;position:relative}
 .ph-empty::before{content:attr(data-ph);position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:max-content;max-width:80%;text-align:center;font:500 13px/1.4 var(--body);letter-spacing:.06em;text-transform:uppercase;color:#fff;background:rgba(35,43,30,.38);padding:10px 16px;border-radius:999px;z-index:1}
@@ -355,9 +384,11 @@ section{scroll-margin-top:72px}
     <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
     <ul class="nav-links" id="menu">
       <li><a href="#stay">The retreat</a></li>
+      <li><a href="#fit">Right for you?</a></li>
       <li><a href="#spaces">Spaces</a></li>
       <li><a href="#included">What you get</a></li>
       <li><a href="#prices">Prices</a></li>
+      <li><a href="#reviews">Reviews</a></li>
       <li><a href="#faq">Questions</a></li>
       <li><a href="#location">Location</a></li>
       <li><a href="#booking" class="btn">Book your stay</a></li>
@@ -419,6 +450,36 @@ section{scroll-margin-top:72px}
       <div class="sig">
         <img src="/img/simon.jpg?v=5" alt="Simon, your host" width="56" height="56" style="width:56px;height:56px;border-radius:50%;object-fit:cover;flex:none">
         <div><b>Simon</b>Your host in Waimate North</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec fit" id="fit" aria-labelledby="fit-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">Honest expectations</p><h2 class="big" id="fit-title">Is Down to Earth<br>right for you?</h2></div>
+      <p class="lead" style="margin:0;max-width:40ch">We'd rather be upfront, so every guest who arrives is happy they came.</p>
+    </div>
+    <div class="fit-grid">
+      <div class="fit-card yes rv">
+        <h3>You'll love it here if…</h3>
+        <ul>
+          <li>You want nature, quiet and a sky full of stars</li>
+          <li>Campfires, hammocks and a wood-fired bath sound like your idea of a holiday</li>
+          <li>You're happy with simple, off-grid living: solar power and compost toilets</li>
+          <li>You care about privacy and slowing down</li>
+          <li>You like friendly animals, including cows that love a pat</li>
+        </ul>
+      </div>
+      <div class="fit-card no rv">
+        <h3>It might not be for you if…</h3>
+        <ul>
+          <li>You're looking for hotel comforts or room service</li>
+          <li>You just need the cheapest bed for the night</li>
+          <li>Insects, outdoor showers and the odd bit of rustic charm would spoil your stay</li>
+          <li>You're planning to arrive late at night without letting us know</li>
+        </ul>
       </div>
     </div>
   </div>
@@ -499,25 +560,27 @@ section{scroll-margin-top:72px}
   <div class="wrap">
     <div class="sec-head">
       <div><p class="eyebrow">Guest reviews</p><h2 class="big" id="rev-title">What our<br>guests say</h2></div>
-      <p class="lead" style="margin:0;max-width:38ch">Guests rate Down to Earth 9.4 out of 10 from 23 reviews.</p>
+      <p class="lead" style="margin:0;max-width:38ch">Words from guests who have stayed at Down to Earth.</p>
     </div>
     <div class="rev-grid">
       <article class="rev feature rv">
-        <h3>A fabulous, relaxing place to stay</h3>
-        <p>Down to Earth was a fabulous, lovely, relaxing place to stay. We absolutely loved the fire heated outdoor bath… I would 100% stay here again.</p>
-        <footer><i>N</i>Natalie, New Zealand</footer>
-      </article>
-      <article class="rev rv">
-        <h3>9.8 host score</h3>
-        <p>Guests consistently rate Simon and the welcome they get at Down to Earth among the best parts of their stay.</p>
-        <footer><i>★</i>Host review score</footer>
-      </article>
-      <article class="rev rv">
-        <h3>What guests mention most</h3>
-        <p>The fire-heated outdoor bath under the stars, the privacy, the peace and quiet, and the simple, down-to-earth feel of the place.</p>
-        <footer><i>★</i>From guest reviews</footer>
+        <h3>“Extremely magical creative space surrounded by beautiful land.”</h3>
+        <p>Guests rate Down to Earth 9.4 out of 10, and the host 9.8 out of 10.</p>
+        <footer><i>L</i>Louise, United Kingdom</footer>
       </article>
     </div>
+    <div class="rev-grid q3">
+      <article class="rev rv"><p>“the simplicity and privacy by far the best place to stay around here.”</p><footer><i>J</i>Johan, New Zealand</footer></article>
+      <article class="rev rv"><p>“Place was beautiful, good thought behind the making and peaceful stay.”</p><footer><i>G</i>Gaurang, India</footer></article>
+      <article class="rev rv"><p>“Great host and lovely and comfy. Really recommend for a quiet get away!”</p><footer><i>K</i>Kate, New Zealand</footer></article>
+      <article class="rev rv"><p>“Down to Earth was a fabulous, lovely, relaxing place to stay.”</p><footer><i>L</i>Latasha, New Zealand</footer></article>
+      <article class="rev rv"><p>“This was the most unique stay we ever had!”</p><footer><i>N</i>Natalie, New Zealand</footer></article>
+      <article class="rev rv"><p>“You'll get all the privacy you want also a great experience living in a cabin.”</p><footer><i>M</i>Michael, New Zealand</footer></article>
+      <article class="rev rv"><p>“Amazing set up and complete privacy. Highly recommended for a relaxing time away for couples.”</p><footer><i>T</i>Taher, New Zealand</footer></article>
+      <article class="rev rv"><p>“The location was peaceful and if felt like and extended camping holiday as i was there for work.”</p><footer><i>D</i>Dennis, New Zealand</footer></article>
+      <article class="rev rv"><p>“The staff was always very concerned about making us feel comfortable.”</p><footer><i>C</i>Camila, Chile</footer></article>
+    </div>
+    <p class="rev-cta rv">Stayed with us? <a href="https://www.facebook.com/downtoearthnz/reviews" target="_blank" rel="noopener">Leave a review on Facebook</a> and help other travellers find us.</p>
   </div>
 </section>
 
@@ -545,6 +608,10 @@ section{scroll-margin-top:72px}
         <a href="#booking" class="btn light">Book a caravan</a>
       </article>
     </div>
+    <div class="direct rv">
+      <div><b>Book direct with Simon</b><span>No booking platform in the middle and no platform fees. Your booking goes straight to the place, and you deal with your host from the start.</span></div>
+      <div><b>Long-term stays</b><span>Working in the area for the season? Ask about weekly and monthly rates for the caravans.</span></div>
+    </div>
   </div>
 </section>
 
@@ -571,13 +638,48 @@ section{scroll-margin-top:72px}
         <div class="ctl"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 4.5a3 3 0 0 1 0 6M21 20c0-2.6-1.6-4.9-4-5.7"/></svg>
           <select id="gu"><option>1 guest</option><option selected>2 guests</option><option>3 guests</option><option>4 guests</option></select></div>
       </div>
+      <div class="field">
+        <label for="ar">Arrival time</label>
+        <div class="ctl"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <select id="ar" required><option value="">Choose a time</option><option>2pm – 4pm</option><option>4pm – 6pm</option><option>6pm – 8pm</option><option>After 8pm (by arrangement)</option></select></div>
+      </div>
+      <div class="field">
+        <label for="vh">Vehicle</label>
+        <div class="ctl"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16V9a2 2 0 0 1 2-2h9l4 4h1a2 2 0 0 1 2 2v3h-2"/><circle cx="7.5" cy="16.5" r="1.5"/><circle cx="16.5" cy="16.5" r="1.5"/></svg>
+          <select id="vh"><option>Car</option><option>Small campervan</option><option>Big campervan</option><option>No vehicle</option></select></div>
+      </div>
+      <div class="field">
+        <label for="pt">Pets</label>
+        <div class="ctl"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="9" r="1.6"/><circle cx="11" cy="6" r="1.6"/><circle cx="15" cy="6" r="1.6"/><circle cx="18" cy="10" r="1.6"/><path d="M8 17c0-3 2-5 4.5-5S17 14 17 17c0 1.5-1.5 2-2.5 2h-4C9 19 8 18.4 8 17z"/></svg>
+          <select id="pt"><option>No pets</option><option>Bringing a dog</option></select></div>
+      </div>
+      <label class="check"><input type="checkbox" id="ms"> I'd like to book a massage with Nadége</label>
       <button class="btn" type="submit">Check availability</button>
     </form>
-    <p class="book-note" id="bookNote">Choose your stay and dates and we'll open an email to Simon with your request, or call <a href="tel:+64210235787">+64 21 0235 7877</a>. Check-in 2pm–8pm, check-out by 11am.</p>
+    <p class="book-note" id="bookNote">Choose your stay and dates and we'll open an email to Simon with your request, or call <a href="tel:+64210235787">+64 21 0235 7877</a>. Check-in 2pm–8pm, check-out by 11am. Arriving after 8pm? Please choose that option so Simon can arrange it with you.</p>
     <div class="book-split">
       <a class="card" href="#booking"><div class="ph" data-ph="Photo: the retro caravan"><img src="/img/caravan-960.jpg?v=5" alt="The retro caravan" loading="lazy" width="960" height="640"></div><div class="meta"><div><b style="font-weight:500">Glamping caravans</b><small>Sleeps 2 | Wood-fired heater | Solar</small></div><span class="go"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div></a>
       <a class="card" href="#faq"><div class="ph" data-ph="Photo: the camping sites"><img src="/img/camping-960.jpg?v=5" alt="Signs to the massage studio and big campervan sites in a grassy field with a black labrador" loading="lazy" width="960" height="640"></div><div class="meta"><div><b style="font-weight:500">Camping sites</b><small>Private camping | Warm showers | Compost toilets</small></div><span class="go"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div></a>
     </div>
+  </div>
+</section>
+
+<section class="sec" id="guidelines" aria-labelledby="gl-title" style="background:var(--mist)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">Before you arrive</p><h2 class="big" id="gl-title">Guest<br>guidelines</h2></div>
+      <p class="lead" style="margin:0;max-width:38ch">A few simple things that keep Down to Earth peaceful for every guest.</p>
+    </div>
+    <ul class="inc-grid">
+      <li class="rv"><b>Arrive between 2pm and 8pm</b><span>Late arrival? Let Simon know in advance so it can be arranged.</span></li>
+      <li class="rv"><b>Check out by 11am</b><span>So the next guests can settle in on time.</span></li>
+      <li class="rv"><b>Leave it as you found it</b><span>Tidy your space before you go. It keeps the place special for everyone.</span></li>
+      <li class="rv"><b>Compost toilets</b><span>Simon will show you how they work when you arrive.</span></li>
+      <li class="rv"><b>Fires in the fire pits only</b><span>Enjoy the campfires, and keep them in the pits provided.</span></li>
+      <li class="rv"><b>No smoking</b><span>Thanks for helping keep the place clean and safe.</span></li>
+      <li class="rv"><b>Pets on request</b><span>Dogs are welcome if you mention them when you book.</span></li>
+      <li class="rv"><b>Respect the land and animals</b><span>Give the cows a pat, and leave the nature as you found it.</span></li>
+    </ul>
   </div>
 </section>
 
@@ -690,11 +792,12 @@ document.getElementById('bookForm').addEventListener('submit',e=>{
   e.preventDefault();const note=document.getElementById('bookNote');
   if(!ci.value||!co.value){note.innerHTML='Please choose both a check-in and a check-out date.';note.style.color='#A4462A';return}
   if(co.value<=ci.value){note.innerHTML='Check-out needs to be after check-in.';note.style.color='#A4462A';return}
+  const ar=document.getElementById('ar').value;if(!ar){note.innerHTML='Please choose your arrival time so Simon can be ready for you.';note.style.color='#A4462A';return}
   const f=d=>new Date(d+'T00:00').toLocaleDateString('en-NZ',{weekday:'short',day:'numeric',month:'short',year:'numeric'});
   const g=document.getElementById('gu').value;
   const sub=`Stay enquiry: ${f(ci.value)} to ${f(co.value)}`;
   const s=document.getElementById('st').value;
-  const msg=`Hi Simon,\n\nI'd love to stay at Down to Earth.\n\nStay: ${s}\nCheck-in: ${f(ci.value)}\nCheck-out: ${f(co.value)}\nGuests: ${g}\nEstimated arrival time: \n\nIs this available for these dates?\n\nThank you,\n`;
+  const msg=`Hi Simon,\n\nI'd love to stay at Down to Earth.\n\nStay: ${s}\nCheck-in: ${f(ci.value)}\nCheck-out: ${f(co.value)}\nGuests: ${g}\nArrival time: ${ar}\nVehicle: ${document.getElementById('vh').value}\nPets: ${document.getElementById('pt').value}\nMassage with Nadége: ${document.getElementById('ms').checked?'Yes please':'No'}\n\nIs this available for these dates?\n\nThank you,\n`;
   note.style.color='';note.innerHTML='Opening your email app… If nothing happens, email <a href="mailto:dtearthnz@gmail.com">dtearthnz@gmail.com</a> or call <a href="tel:+64210235787">+64 21 0235 7877</a>.';
   location.href=`mailto:dtearthnz@gmail.com?subject=${encodeURIComponent(sub)}&body=${encodeURIComponent(msg)}`;
 });
@@ -715,6 +818,8 @@ const KB=[
  [/off.?grid|power|solar|toilet|shower|wifi|wi-fi|internet|reception/i,"It's genuine off-grid glamping: solar power, compost toilets and warm showers. Wi-Fi is included."],
  [/check.?in|check.?out|arriv|late|time|key/i,"Check-in is 2pm to 8pm and check-out is 9am to 11am. If you're arriving late, please let Simon know your arrival time in advance at dtearthnz@gmail.com or +64 21 0235 7877."],
  [/include|amenit|what.*(get|have|offer)|hammock|yoga|volleyball|badminton|fire|cow|organic|egg/i,"You get ancient forest streams and ponds, sunrise and sunset views, BBQs and camp fires, hammocks, a yoga deck, a volleyball and badminton court, cows that love a pat, organic kitchen and bathroom products, and Wi-Fi. Organic eggs, veggies and fruit are available for a little extra."],
+ [/right for|suit|expect|rustic|bug|insect|hotel/i,"Down to Earth suits people who want nature, quiet, campfires and simple off-grid living. It's not a hotel, so if you're after hotel comforts or just the cheapest bed, it might not be the right fit."],
+ [/long.?term|week|month|season|work/i,"Working in the area for the season? Ask Simon about weekly and monthly rates for the caravans at dtearthnz@gmail.com or +64 21 0235 7877."],
  [/pet|dog|cat/i,"Pets are welcome on request. Just mention your dog when you ask about your dates."],
  [/kid|child|famil|cot/i,"Children of any age are welcome. There are no cots or extra beds, so please check the setup with Simon when you enquire."],
  [/massage|healing|spa|nad/i,"Nadége runs Healing Touch massage from her studio on the property. Mention it in your enquiry and she'll be in touch."],

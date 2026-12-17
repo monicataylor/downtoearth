@@ -15,7 +15,9 @@ FACTS YOU CAN RELY ON:
 - Check-in 2pm to 8pm. Check-out 9am to 11am. Late arrivals should let Simon know their arrival time in advance.
 - Pets welcome on request. Children of any age welcome; no cots or extra beds. No smoking.
 - Nearby: Bay of Islands Airport 6 km, Kemp House and Stone Store 14 km, Haruru Falls 17 km, Paihia and Waitangi Treaty Grounds about 25 km.
-- Guests rate it 9.4 out of 10 from 23 reviews, and mention the outdoor bath, privacy, peace and quiet, and friendly hosts.
+- Guests rate it 9.4 out of 10 (host 9.8). Guests praise the privacy, peace and quiet, the simplicity, the magical setting and the friendly host.
+- It suits guests who want nature, quiet, campfires and simple off-grid living; it is not a hotel and is not about the cheapest bed. Long-term weekly/monthly caravan rates are available for seasonal workers.
+- Guidelines: arrive 2pm to 8pm (late arrivals by arrangement only), check out by 11am, leave your space as you found it, fires only in the fire pits, no smoking, pets on request.
 - Prices (NZD): campervan or tent site NZ$20 per night off season, NZ$25 per night in high season (15 Dec to 15 Feb). Rent a caravan from NZ$200 per night for 2 people. Long-term rates available (Simon confirms details).
 - To book: use the Booking section on this page (choose stay and dates, it opens an email to Simon) or contact Simon directly.
 
