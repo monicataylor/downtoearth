@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Down to Earth NZ | Off-Grid Glamping in Waimate North, Kerikeri</title>
+<meta name="description" content="Down to Earth NZ is an off-grid glamping retreat at 852 Waimate North Road, ten minutes from Kerikeri: a restored 1960 retro caravan, camping sites and a private wood-fired outdoor bath on the edge of an olive grove.">
+<meta property="og:title" content="Down to Earth NZ — Off-grid glamping near Kerikeri">
+<meta property="og:description" content="A restored retro caravan, camping and a wood-fired outdoor bath under the Northland stars.">
+<meta property="og:image" content="/img/caravan-1920.jpg">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%234B6A35'/%3E%3Cpath d='M32 14c-8 10-14 16-14 24a14 14 0 0 0 28 0c0-8-6-14-14-24z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --white:#ffffff;
+  --mist:#F6F3EA;
+  --sky-50:#EEEFE3;
+  --sky-100:#DDE3CA;
+  --sky-300:#B9C79B;
+  --sky-500:#7E9B57;
+  --sky-700:#4B6A35;
+  --ink:#232B1E;
+  --ink-2:#5E6656;
+  --line:#E4E0D2;
+  --radius:18px;
+  --pad:clamp(20px,5vw,72px);
+  --max:1280px;
+  --head:'Jost',system-ui,sans-serif;
+  --body:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--white);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.eyebrow{font:500 12px/1 var(--body);letter-spacing:.18em;text-transform:uppercase;color:var(--sky-700);margin:0 0 16px}
+h1,h2,h3{font-family:var(--head);font-weight:400;margin:0;letter-spacing:.01em}
+h2.big{font-size:clamp(34px,5.4vw,68px);line-height:1.02;text-transform:uppercase;font-weight:400}
+.lead{font-size:clamp(16px,1.4vw,18px);color:var(--ink-2);max-width:56ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 34px;border-radius:999px;border:0;background:var(--sky-700);color:#fff;font:500 15px/1 var(--body);text-decoration:none;cursor:pointer;transition:background .2s,transform .2s;white-space:nowrap}
+.btn:hover{background:#3B5629}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn.light{background:#fff;color:var(--ink)}
+.btn.light:hover{background:var(--sky-50)}
+:focus-visible{outline:3px solid var(--sky-500);outline-offset:3px}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:500 16px/1 var(--head);letter-spacing:.04em}
+.brand-mark{width:30px;height:30px;border-radius:50%;background:var(--sky-500);display:grid;place-items:center;flex:none}
+.nav-links{display:flex;gap:34px;align-items:center;list-style:none;margin:0;padding:0}
+.nav-links a{text-decoration:none;font-size:14px;color:var(--ink);position:relative}
+.nav-links a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1.5px;background:var(--sky-500);transform:scaleX(0);transition:transform .25s;transform-origin:left}
+.nav-links a:not(.btn):hover::after{transform:scaleX(1)}
+.nav-links .btn{height:42px;padding:0 22px;font-size:14px;color:#fff}
+.menu-btn{display:none;width:44px;height:44px;border:0;background:none;cursor:pointer;padding:10px;margin-right:-10px}
+.menu-btn span{display:block;height:1.5px;background:var(--ink);margin:6px 0;transition:transform .25s,opacity .25s}
+.menu-open .menu-btn span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.menu-open .menu-btn span:nth-child(2){opacity:0}
+.menu-open .menu-btn span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+
+/* HERO */
+.hero{padding:clamp(48px,8vw,104px) 0 clamp(36px,5vw,64px)}
+.hero h1{font-size:clamp(38px,7.2vw,104px);line-height:.95;text-transform:uppercase;font-weight:400;letter-spacing:-.005em}
+.hero h1 .l2{display:block;padding-left:clamp(0px,12vw,180px)}
+.hero h1 .small{display:block;font-size:.42em;letter-spacing:.14em;color:var(--sky-700);margin-bottom:.35em;font-weight:400}
+.hero-row{display:flex;align-items:center;justify-content:space-between;gap:32px;margin-top:clamp(28px,4vw,44px);padding-left:clamp(0px,12vw,180px)}
+.hero-row p{margin:0;max-width:46ch;color:var(--ink-2);font-size:15px}
+.hero-row .btn{min-width:240px}
+.hero-img{position:relative;width:100%;height:clamp(320px,42vw,620px);overflow:hidden;background:var(--sky-50)}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:62% 45%}
+.hero-badge{position:absolute;left:var(--pad);bottom:24px;background:#fff;border-radius:14px;padding:14px 18px;display:flex;gap:14px;align-items:center;box-shadow:0 10px 30px rgba(35,43,30,.12);max-width:calc(100% - 2*var(--pad))}
+.hero-badge b{font:500 22px/1 var(--head);color:var(--sky-700)}
+.hero-badge span{font-size:13px;line-height:1.35;color:var(--ink-2)}
+
+/* FACTS */
+.facts{background:var(--mist);border-bottom:1px solid var(--line)}
+.facts ul{list-style:none;margin:0 auto;padding:26px var(--pad);max-width:var(--max);display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.facts li{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--ink)}
+.facts svg{flex:none;width:36px;height:36px;padding:8px;border-radius:50%;background:#fff;color:var(--sky-700);box-shadow:0 0 0 1px var(--line)}
+
+section{scroll-margin-top:72px}
+.sec{padding:clamp(72px,10vw,128px) 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:clamp(32px,4vw,52px)}
+
+/* ABOUT */
+.about{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(32px,6vw,88px);align-items:center}
+.about-media{position:relative}
+.about-media .main{border-radius:var(--radius);overflow:hidden;aspect-ratio:4/5}
+.about-media .main img{width:100%;height:100%;object-fit:cover}
+.about-media .float{position:absolute;right:-6%;bottom:-8%;width:46%;border-radius:14px;overflow:hidden;border:6px solid #fff;box-shadow:0 18px 40px rgba(35,43,30,.14);aspect-ratio:1/1}
+.about-media .float img{width:100%;height:100%;object-fit:cover}
+.about p{color:var(--ink-2)}
+.about .sig{margin-top:28px;display:flex;align-items:center;gap:14px;font-size:14px}
+.about .sig b{font:500 18px/1.2 var(--head);color:var(--ink);display:block}
+.ticks{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px}
+.ticks li{position:relative;padding-left:26px;font-size:15px}
+.ticks li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:50%;background:var(--sky-100) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-4.8' fill='none' stroke='%234B6A35' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+
+/* SPACES */
+.spaces{background:var(--mist)}
+.arrows{display:flex;gap:10px}
+.arrow{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--ink);background:#fff;display:grid;place-items:center;cursor:pointer;transition:background .2s,color .2s}
+.arrow:hover{background:var(--ink);color:#fff}
+.track{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(300px,38%);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--pad) 8px;padding-left:max(var(--pad),calc((100vw - var(--max))/2 + var(--pad)));scroll-padding-left:max(var(--pad),calc((100vw - var(--max))/2 + var(--pad)));scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.card{scroll-snap-align:start;text-decoration:none;color:inherit}
+.card .ph{border-radius:var(--radius);overflow:hidden;aspect-ratio:4/5;background:var(--sky-50)}
+.card:nth-child(even) .ph{aspect-ratio:4/4.2}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.card:hover .ph img{transform:scale(1.04)}
+.card .meta{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding-top:14px}
+.card h3{font:500 17px/1.3 var(--body)}
+.card small{display:block;color:var(--ink-2);font-size:13px;margin-top:2px}
+.card .go{width:32px;height:32px;flex:none;border-radius:50%;display:grid;place-items:center;background:#fff;box-shadow:0 0 0 1px var(--line);color:var(--sky-700)}
+
+/* FEATURE BAND */
+.band{position:relative;min-height:clamp(440px,48vw,640px);display:flex;align-items:flex-end;overflow:hidden;color:#fff}
+.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(35,43,30,.05) 20%,rgba(35,43,30,.62) 100%)}
+.band .wrap{position:relative;z-index:1;width:100%;padding-bottom:clamp(36px,5vw,64px);display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.band h2{color:#fff}
+.band p{max-width:44ch;margin:14px 0 0;color:rgba(255,255,255,.92)}
+
+/* GALLERY */
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(120px,14vw,190px);gap:16px}
+.gallery button{all:unset;cursor:zoom-in;border-radius:14px;overflow:hidden;background:var(--sky-50);position:relative}
+.gallery button:focus-visible{outline:3px solid var(--sky-500);outline-offset:3px}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gallery button:hover img{transform:scale(1.04)}
+.gallery .g1{grid-column:span 7;grid-row:span 3}.gallery .g2{grid-column:span 5;grid-row:span 2}.gallery .g3{grid-column:span 5;grid-row:span 1}
+.gallery .g4{grid-column:span 4;grid-row:span 2}.gallery .g5{grid-column:span 4;grid-row:span 2}.gallery .g6{grid-column:span 4;grid-row:span 2}
+
+/* REVIEWS */
+.reviews{background:linear-gradient(180deg,#fff 0%,var(--sky-50) 100%)}
+.rev-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.rev{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;gap:14px;position:relative}
+.rev::before{content:"\201C";position:absolute;top:8px;right:24px;font:400 88px/1 var(--head);color:var(--sky-100)}
+.rev h3{font:500 clamp(19px,1.8vw,23px)/1.3 var(--head);padding-right:44px}
+.rev p{margin:0;color:var(--ink-2);font-size:15px}
+.rev > p:first-child{padding-right:44px}
+.rev .more{margin:0}
+.rev footer{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-2);display:flex;align-items:center;gap:10px}
+.rev footer i{width:34px;height:34px;border-radius:50%;background:var(--sky-100);display:grid;place-items:center;color:var(--sky-700);font-style:normal;font-weight:600}
+.rev.feature{grid-column:span 2;background:var(--sky-700);border-color:var(--sky-700);color:#fff}
+.rev.feature::before{color:rgba(255,255,255,.18)}
+.rev.feature p{color:rgba(255,255,255,.9);font-size:clamp(16px,1.4vw,18px)}
+.rev.feature footer{border-color:rgba(255,255,255,.25);color:rgba(255,255,255,.85)}
+.rev.feature footer i{background:rgba(255,255,255,.18);color:#fff}
+
+/* BOOKING */
+.booking-bar{display:grid;grid-template-columns:1fr 1fr 1fr 1fr auto;gap:28px;align-items:end;margin-top:8px}
+.field label{display:block;font-size:12px;color:var(--ink-2);margin-bottom:6px;letter-spacing:.02em}
+.field .ctl{display:flex;align-items:center;gap:10px;border-bottom:1.5px solid var(--line);padding:8px 0;transition:border-color .2s}
+.field .ctl:focus-within{border-color:var(--sky-500)}
+.field svg{flex:none;color:var(--ink-2)}
+.field input,.field select{border:0;outline:0;background:transparent;width:100%;font-size:15px;padding:4px 0;min-height:28px;-webkit-appearance:none;appearance:none}
+.field select{cursor:pointer}
+.booking-bar .btn{min-width:220px}
+.book-note{margin-top:22px;font-size:14px;color:var(--ink-2)}
+.book-split{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:clamp(40px,5vw,64px)}
+.book-split .card .ph{border-radius:var(--radius);overflow:hidden;aspect-ratio:16/11}
+.book-split .ph img{width:100%;height:100%;object-fit:cover}
+.book-split .meta{display:flex;justify-content:space-between;padding-top:12px;font-size:15px}
+.book-split .meta small{color:var(--ink-2);display:block;font-size:13px}
+
+/* LOCATION */
+.loc{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(32px,5vw,72px);align-items:stretch}
+.loc-list{list-style:none;margin:28px 0 0;padding:0;border-top:1px solid var(--line)}
+.loc-list li{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
+.loc-list li span:last-child{color:var(--ink-2);text-align:right}
+.map{border-radius:var(--radius);overflow:hidden;min-height:420px;background:var(--sky-50);border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
+
+/* CONTACT / FOOTER */
+.contact{background:var(--ink);color:#fff;padding:clamp(72px,9vw,112px) 0 0}
+.contact h2{color:#fff}
+.contact .lead{color:rgba(255,255,255,.75)}
+.c-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(32px,5vw,72px);align-items:start}
+.c-list{display:grid;gap:12px}
+.c-item{display:flex;gap:16px;align-items:center;padding:18px 20px;border-radius:14px;background:rgba(255,255,255,.06);text-decoration:none;transition:background .2s;min-width:0}
+.c-item:hover{background:rgba(255,255,255,.12)}
+.c-item .ic{width:42px;height:42px;border-radius:50%;background:var(--sky-500);display:grid;place-items:center;flex:none;color:#fff}
+.c-item small{display:block;font-size:12px;color:rgba(255,255,255,.6);letter-spacing:.04em}
+.c-item span{font-size:15px;overflow-wrap:anywhere}
+.foot{margin-top:clamp(64px,8vw,96px);border-top:1px solid rgba(255,255,255,.12);padding:26px 0 calc(26px + env(safe-area-inset-bottom));font-size:13px;color:rgba(255,255,255,.6)}
+.foot .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.foot a{color:rgba(255,255,255,.8);text-decoration:none}
+
+/* LIGHTBOX */
+.lb{position:fixed;inset:0;z-index:90;background:rgba(20,24,16,.92);display:none;align-items:center;justify-content:center;padding:24px}
+.lb.open{display:flex}
+.lb img{max-width:min(1400px,100%);max-height:86vh;border-radius:10px;width:auto;height:auto}
+.lb button{position:absolute;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;cursor:pointer;display:grid;place-items:center}
+
+/* CHAT */
+.chat-fab{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom));z-index:80;height:58px;padding:0 22px 0 18px;border-radius:999px;border:0;background:var(--sky-700);color:#fff;display:flex;align-items:center;gap:10px;font:500 15px/1 var(--body);cursor:pointer;box-shadow:0 14px 34px rgba(75,106,53,.38);transition:transform .2s}
+.chat-fab:hover{transform:translateY(-2px)}
+.chat-fab .dot{width:9px;height:9px;border-radius:50%;background:#7CF0B0;box-shadow:0 0 0 3px rgba(124,240,176,.25)}
+.chat{position:fixed;right:20px;bottom:calc(92px + env(safe-area-inset-bottom));z-index:85;width:380px;max-width:calc(100vw - 40px);height:min(600px,calc(100vh - 130px));height:min(600px,calc(100dvh - 130px));background:#fff;border-radius:20px;box-shadow:0 24px 64px rgba(35,43,30,.22);display:flex;flex-direction:column;overflow:hidden;opacity:0;transform:translateY(14px) scale(.98);pointer-events:none;transition:opacity .22s,transform .22s;border:1px solid var(--line)}
+.chat.open{opacity:1;transform:none;pointer-events:auto}
+.chat-head{background:var(--sky-700);color:#fff;padding:16px 18px;display:flex;align-items:center;gap:12px}
+.chat-head .av{width:40px;height:40px;border-radius:50%;background:#fff;color:var(--sky-700);display:grid;place-items:center;flex:none}
+.chat-head b{display:block;font:500 16px/1.2 var(--head)}
+.chat-head small{font-size:12px;opacity:.85}
+.chat-head button{margin-left:auto;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;cursor:pointer;display:grid;place-items:center}
+.chat-body{flex:1;overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:10px;background:var(--mist);overscroll-behavior:contain}
+.msg{max-width:86%;padding:11px 14px;border-radius:16px;font-size:14px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}
+.msg.bot{background:#fff;border:1px solid var(--line);border-bottom-left-radius:4px;align-self:flex-start}
+.msg.me{background:var(--sky-700);color:#fff;border-bottom-right-radius:4px;align-self:flex-end}
+.msg a{color:var(--sky-700)}
+.typing{display:inline-flex;gap:4px}
+.typing i{width:6px;height:6px;border-radius:50%;background:var(--sky-300);animation:b 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes b{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-5px)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0 18px 12px;background:var(--mist)}
+.chips button{border:1px solid var(--sky-300);background:#fff;color:var(--sky-700);border-radius:999px;padding:7px 12px;font-size:13px;cursor:pointer}
+.chips button:hover{background:var(--sky-50)}
+.chat-form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line);background:#fff}
+.chat-form input{flex:1;min-width:0;border:1px solid var(--line);border-radius:999px;padding:0 16px;height:46px;font-size:16px;outline:0}
+.chat-form input:focus{border-color:var(--sky-500)}
+.chat-form button{width:46px;height:46px;border-radius:50%;border:0;background:var(--sky-700);color:#fff;cursor:pointer;display:grid;place-items:center;flex:none}
+.chat-form button:disabled{opacity:.5}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
+
+
+/* PHOTO PLACEHOLDERS (shown until real photos are added to /img) */
+.ph-empty{background:linear-gradient(145deg,#DDE3CA 0%,#B9C79B 55%,#7E9B57 100%)!important;position:relative}
+.ph-empty::before{content:attr(data-ph);position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:max-content;max-width:80%;text-align:center;font:500 13px/1.4 var(--body);letter-spacing:.06em;text-transform:uppercase;color:#fff;background:rgba(35,43,30,.38);padding:10px 16px;border-radius:999px;z-index:1}
+.band.ph-empty{background:linear-gradient(160deg,#4B6A35 0%,#2E4321 100%)!important}
+.band.ph-empty::before{top:24%}
+/* FIREFLIES */
+#flies{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40}
+
+/* RESPONSIVE */
+@media (max-width:1024px){
+  .facts ul{grid-template-columns:repeat(2,1fr)}
+  .track{grid-auto-columns:minmax(280px,46%)}
+  .booking-bar{grid-template-columns:1fr 1fr;gap:22px}
+  .booking-bar .btn{grid-column:1/-1;width:100%}
+}
+@media (max-width:860px){
+  .nav-links{position:fixed;top:72px;left:0;right:0;bottom:0;background:#fff;flex-direction:column;align-items:flex-start;gap:0;padding:12px var(--pad) 32px;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility .25s;overflow-y:auto}
+  .menu-open .nav-links{transform:none;opacity:1;visibility:visible}
+  .nav-links li{width:100%;border-bottom:1px solid var(--line)}
+  .nav-links li:last-child{border:0;padding-top:24px}
+  .nav-links a:not(.btn){display:block;padding:18px 0;font:400 24px/1.2 var(--head)}
+  .nav-links a:not(.btn)::after{display:none}
+  .nav-links .btn{width:100%;height:52px;font-size:15px}
+  .menu-btn{display:block}
+  .hero-row{flex-direction:column;align-items:flex-start;padding-left:0}
+  .hero h1 .l2{padding-left:0}
+  .about,.loc,.c-grid{grid-template-columns:1fr}
+  .about-media{margin-right:6%;margin-bottom:10%}
+  .rev-grid{grid-template-columns:1fr}
+  .rev.feature{grid-column:auto}
+  .gallery{grid-template-columns:repeat(6,1fr);grid-auto-rows:clamp(110px,24vw,180px);gap:10px}
+  .gallery .g1{grid-column:span 6;grid-row:span 2}.gallery .g2,.gallery .g3{grid-column:span 3;grid-row:span 2}
+  .gallery .g4{grid-column:span 6;grid-row:span 2}.gallery .g5,.gallery .g6{grid-column:span 3;grid-row:span 2}
+  .book-split{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .nav .wrap{height:64px}
+  .nav-links{top:64px}
+  section{scroll-margin-top:64px}
+  .brand{font-size:15px}
+  .hero{padding-top:40px}
+  .hero-row .btn{width:100%;min-width:0}
+  .hero-img{height:62vw;min-height:280px}
+  .hero-img img{object-position:72% 50%}
+  .hero-badge{left:14px;bottom:14px;padding:10px 14px}
+  .hero-badge b{font-size:18px}
+  .hero-badge span{font-size:12px}
+  .facts ul{grid-template-columns:1fr 1fr;gap:16px 12px;padding:22px var(--pad)}
+  .facts li{font-size:13px;gap:10px}
+  .facts svg{width:32px;height:32px;padding:7px}
+  .ticks{grid-template-columns:1fr}
+  .sec-head{flex-direction:column;align-items:flex-start}
+  .track{grid-auto-columns:82%;gap:14px}
+  .booking-bar{grid-template-columns:1fr;gap:18px}
+  .loc-list li{flex-direction:column;gap:2px}
+  .loc-list li span:last-child{text-align:left}
+  .map,.map iframe{min-height:320px}
+  .chat{right:0;left:0;bottom:0;width:100%;max-width:none;height:100%;height:100dvh;border-radius:0;border:0}
+  .chat-head{padding-top:calc(16px + env(safe-area-inset-top))}
+  .chat-form{padding-bottom:calc(12px + env(safe-area-inset-bottom))}
+  .chat-fab{right:14px;bottom:calc(14px + env(safe-area-inset-bottom));height:54px;padding:0 18px 0 16px}
+  .chat-open .chat-fab{display:none}
+}
+@media (max-width:360px){
+  .facts ul{grid-template-columns:1fr}
+  .chat-fab .lbl{display:none}
+  .chat-fab{width:56px;padding:0;justify-content:center}
+}
+
+.faq-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(32px,6vw,96px);align-items:start}
+.faq-list{border-top:1px solid var(--line)}
+.faq-list details{border-bottom:1px solid var(--line)}
+.faq-list summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:400 clamp(18px,1.6vw,21px)/1.35 var(--head);color:var(--ink)}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--sky-50);color:var(--sky-700);font:500 18px/1 var(--body);transition:transform .25s}
+.faq-list details[open] summary::after{transform:rotate(45deg)}
+.faq-list details p{margin:0 0 22px;color:var(--ink-2);max-width:62ch}
+@media (max-width:860px){.faq-grid{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Campground", "name": "Down to Earth NZ", "description": "An off-grid glamping retreat in Waimate North, near Kerikeri: a restored retro caravan, camping sites and a private wood-fired outdoor bath.", "url": "https://downtoearth.vercel.app/", "telephone": "+64 21 0235 7877", "email": "dtearthnz@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "852 Waimate North Road", "addressLocality": "Kerikeri", "postalCode": "0293", "addressRegion": "Northland", "addressCountry": "NZ"}, "geo": {"@type": "GeoCoordinates", "latitude": -35.29882, "longitude": 173.89234}, "checkinTime": "14:00", "checkoutTime": "11:00", "petsAllowed": true, "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "Wood-fired outdoor bath", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Solar power", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Barbecue", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Free parking", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Picnic area", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Massage", "value": true}], "sameAs": ["https://www.facebook.com/downtoearthnz/"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it really off-grid?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, and that's the point. Power comes from solar, there's a compost toilet and an outdoor shower, and there's no Wi-Fi or TV, though mobile reception is available. It's genuine glamping for people who want to slow down and be outdoors."}}, {"@type": "Question", "name": "What are the check-in and check-out times?", "acceptedAnswer": {"@type": "Answer", "text": "Check-in is from 2pm to 8pm and check-out is from 9am to 11am. If you're arriving late, please let Simon know your arrival time in advance so everything is ready for you."}}, {"@type": "Question", "name": "How far is it from Kerikeri?", "acceptedAnswer": {"@type": "Answer", "text": "About a 10-minute drive along rural roads. Bay of Islands Airport is 6 km away, and Paihia and the Waitangi Treaty Grounds are around 25 km."}}, {"@type": "Question", "name": "Can I cook?", "acceptedAnswer": {"@type": "Answer", "text": "There's an outdoor dining area with a barbecue, a fridge and tea and coffee making facilities, plus a picnic area in the grounds."}}, {"@type": "Question", "name": "Can I bring my dog?", "acceptedAnswer": {"@type": "Answer", "text": "Pets are welcome on request, so just mention it when you ask about your dates."}}, {"@type": "Question", "name": "Are children welcome?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, children of any age are welcome. There are no cots or extra beds, so please check the setup with Simon when you enquire."}}, {"@type": "Question", "name": "Can I book a massage during my stay?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Nadége runs Healing Touch massage from her studio on the property. Mention it in your enquiry and she'll be in touch."}}, {"@type": "Question", "name": "How do I book?", "acceptedAnswer": {"@type": "Answer", "text": "Choose your stay and dates in the Booking section above and tap \"Check availability\". It opens an email to Simon with your request. You can also call him on +64 21 0235 7877."}}]}</script>
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="wrap">
+    <a href="#top" class="brand" aria-label="Down to Earth NZ home">
+      <span class="brand-mark"><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2c1.8 3.4 6 5.6 6 10.4A6 6 0 0 1 6 12.4C6 7.6 10.2 5.4 12 2z"/></svg></span>
+      Down to Earth NZ
+    </a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="menu">
+      <li><a href="#stay">The retreat</a></li>
+      <li><a href="#spaces">Spaces</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#faq">Questions</a></li>
+      <li><a href="#location">Location</a></li>
+      <li><a href="#booking" class="btn">Book your stay</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <h1 id="hero-title" class="rv">
+      <span class="small">Waimate North · Kerikeri</span>
+      Welcome to
+      <span class="l2">Down to Earth</span>
+    </h1>
+    <div class="hero-row rv">
+      <p>An off-grid glamping retreat in the rolling hills of Waimate North: a restored retro caravan under a tōtara tree, a wood-fired outdoor bath on the edge of the olive grove, and nights under the stars, ten minutes from Kerikeri.</p>
+      <a href="#booking" class="btn">Book now</a>
+    </div>
+  </div>
+</section>
+
+<div class="hero-img" data-ph="Photo: the retro caravan">
+  <img src="/img/caravan-1920.jpg" alt="The restored 1960 retro caravan nestled under a tōtara tree" width="1920" height="1280" fetchpriority="high">
+  <div class="hero-badge">
+    <b>9.4</b>
+    <span>Guest rating from 23 reviews<br>— Booking.com</span>
+  </div>
+</div>
+
+<div class="facts">
+  <ul>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6M3 18h18M3 18v2m18-2v2M7 10V7a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3"/></svg>Wood-fired outdoor bath</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Solar powered &amp; off-grid</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M8 4v6"/></svg>10 minutes from Kerikeri</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M7 17V9a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v8M9 21h6"/><circle cx="12" cy="4" r="1"/></svg>Free on-site parking</li>
+  </ul>
+</div>
+
+<section class="sec" id="stay" aria-labelledby="about-title">
+  <div class="wrap about">
+    <div class="about-media rv">
+      <div class="main" data-ph="Photo: wood-fired bath"><img src="/img/bath-960.jpg" alt="The private wood-fired bathtub on the edge of the olive grove" loading="lazy" width="960" height="1200"></div>
+      <div class="float" data-ph="Photo: the grounds"><img src="/img/grounds-960.jpg" alt="Landscaped grounds at Down to Earth" loading="lazy" width="960" height="960"></div>
+    </div>
+    <div class="rv">
+      <p class="eyebrow">The retreat</p>
+      <h2 class="big" id="about-title">Simple living,<br>done properly</h2>
+      <p class="lead" style="margin-top:22px">Down to Earth is a small off-grid retreat for people who want the real thing: fresh air, birdsong, a wood-fired bath and a sky full of stars, rather than another hotel room.</p>
+      <p>The heart of it is a lovingly restored 1960 retro caravan, privately nestled under a tōtara tree with a wood-fired heater, fridge and solar power. Nearby, your own wood-fired bathtub sits on the edge of a mature olive grove. It's genuine glamping, with a compost toilet and an outdoor shower, so if that sounds like your kind of escape, you'll love it here.</p>
+      <ul class="ticks">
+        <li>Restored 1960 retro caravan</li>
+        <li>Wood-fired heater &amp; fridge</li>
+        <li>Private wood-fired bathtub</li>
+        <li>Outdoor dining &amp; barbecue</li>
+        <li>Picnic area &amp; yoga deck</li>
+        <li>A lake about 50 m away</li>
+      </ul>
+      <div class="sig">
+        <span class="brand-mark" style="width:44px;height:44px"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 3c-3 4-6 6.5-6 10a6 6 0 0 0 12 0c0-3.5-3-6-6-10z"/></svg></span>
+        <div><b>Simon</b>Your host in Waimate North</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec spaces" id="spaces" aria-labelledby="spaces-title">
+  <div class="wrap sec-head">
+    <div>
+      <p class="eyebrow">Where you'll stay</p>
+      <h2 class="big" id="spaces-title">Stays &amp; extras</h2>
+    </div>
+    <div class="arrows">
+      <button class="arrow" data-dir="-1" aria-label="Previous"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <button class="arrow" data-dir="1" aria-label="Next"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
+  </div>
+  <div class="track" id="track">
+    <a class="card" href="#booking"><div class="ph" data-ph="Photo: retro caravan"><img src="/img/caravan-960.jpg" alt="The retro caravan" loading="lazy" width="960" height="1200"></div><div class="meta"><div><h3>The Retro Caravan</h3><small>1960 restoration · Wood-fired heater</small></div><span class="go"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div></a>
+    <a class="card" href="#booking"><div class="ph" data-ph="Photo: new caravan"><img src="/img/new-caravan-960.jpg" alt="The new caravan" loading="lazy" width="960" height="1200"></div><div class="meta"><div><h3>The New Caravan</h3><small>Glamping for two · New this season</small></div><span class="go"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div></a>
+    <a class="card" href="#booking"><div class="ph" data-ph="Photo: camping sites"><img src="/img/camping-960.jpg" alt="The camping sites" loading="lazy" width="960" height="1200"></div><div class="meta"><div><h3>Camping Sites</h3><small>Pitch your tent · Off-grid</small></div><span class="go"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div></a>
+    <a class="card" href="#booking"><div class="ph" data-ph="Photo: wood-fired bath"><img src="/img/bath-960.jpg" alt="The wood-fired bath" loading="lazy" width="960" height="1200"></div><div class="meta"><div><h3>Wood-fired Bath</h3><small>Under the stars · Olive grove</small></div><span class="go"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div></a>
+    <a class="card" href="#booking"><div class="ph" data-ph="Photo: massage studio"><img src="/img/massage-960.jpg" alt="The massage studio" loading="lazy" width="960" height="1200"></div><div class="meta"><div><h3>Healing Touch Massage</h3><small>With Nadége · On site</small></div><span class="go"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div></a>
+    <a class="card" href="#booking"><div class="ph" data-ph="Photo: safari tent spot"><img src="/img/safari-tent-960.jpg" alt="The safari tent spot" loading="lazy" width="960" height="1200"></div><div class="meta"><div><h3>Safari Tent</h3><small>Coming soon · Landscaped spot</small></div><span class="go"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div></a>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="band-title" data-ph="Photo: Waimate North at dusk">
+  <img src="/img/landscape-1920.jpg" alt="Rolling hills of Waimate North at dusk" loading="lazy" width="1920" height="1280">
+  <div class="wrap">
+    <div>
+      <h2 class="big" id="band-title">Under the<br>Northland stars</h2>
+      <p>Rolling hills, clear rivers and pure spring water. Waimate North is ten minutes from Kerikeri and central to the whole Far North, so it's perfect for a three-day stay.</p>
+    </div>
+    <a href="#location" class="btn light">Explore the area</a>
+  </div>
+</section>
+
+<section class="sec" id="gallery" aria-labelledby="gal-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">Gallery</p><h2 class="big" id="gal-title">Take a look around</h2></div>
+    </div>
+    <div class="gallery">
+      <button class="g1" data-full="/img/caravan-1920.jpg" aria-label="Enlarge photo of the retro caravan" data-ph="Photo: retro caravan"><img src="/img/caravan-960.jpg" alt="The retro caravan" loading="lazy" width="960" height="640"></button>
+      <button class="g2" data-full="/img/bath-1920.jpg" aria-label="Enlarge photo of the wood-fired bath" data-ph="Photo: wood-fired bath"><img src="/img/bath-960.jpg" alt="The wood-fired bath" loading="lazy" width="960" height="640"></button>
+      <button class="g3" data-full="/img/olive-grove-1920.jpg" aria-label="Enlarge photo of the olive grove" data-ph="Photo: olive grove"><img src="/img/olive-grove-960.jpg" alt="The olive grove" loading="lazy" width="960" height="640"></button>
+      <button class="g4" data-full="/img/new-caravan-1920.jpg" aria-label="Enlarge photo of the new caravan" data-ph="Photo: new caravan"><img src="/img/new-caravan-960.jpg" alt="The new caravan" loading="lazy" width="960" height="640"></button>
+      <button class="g5" data-full="/img/camping-1920.jpg" aria-label="Enlarge photo of the camping sites" data-ph="Photo: camping sites"><img src="/img/camping-960.jpg" alt="The camping sites" loading="lazy" width="960" height="640"></button>
+      <button class="g6" data-full="/img/grounds-1920.jpg" aria-label="Enlarge photo of the grounds" data-ph="Photo: grounds"><img src="/img/grounds-960.jpg" alt="The grounds" loading="lazy" width="960" height="640"></button>
+    </div>
+  </div>
+</section>
+
+<section class="sec reviews" id="reviews" aria-labelledby="rev-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">Guest reviews</p><h2 class="big" id="rev-title">What our<br>guests say</h2></div>
+      <p class="lead" style="margin:0;max-width:38ch">Guests rate Down to Earth 9.4 out of 10 from 23 reviews.</p>
+    </div>
+    <div class="rev-grid">
+      <article class="rev feature rv">
+        <h3>A fabulous, relaxing place to stay</h3>
+        <p>Down to Earth was a fabulous, lovely, relaxing place to stay. We absolutely loved the fire heated outdoor bath… I would 100% stay here again.</p>
+        <footer><i>N</i>Natalie, New Zealand</footer>
+      </article>
+      <article class="rev rv">
+        <h3>9.8 host score</h3>
+        <p>Guests consistently rate Simon and the welcome they get at Down to Earth among the best parts of their stay.</p>
+        <footer><i>★</i>Host review score</footer>
+      </article>
+      <article class="rev rv">
+        <h3>What guests mention most</h3>
+        <p>The fire-heated outdoor bath under the stars, the privacy, the peace and quiet, and the simple, down-to-earth feel of the place.</p>
+        <footer><i>★</i>From guest reviews</footer>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="booking" aria-labelledby="book-title">
+  <div class="wrap">
+    <p class="eyebrow">Plan your stay</p>
+    <h2 class="big" id="book-title">Booking</h2>
+    <form class="booking-bar" id="bookForm" style="margin-top:32px" novalidate>
+      <div class="field">
+        <label for="ci">Check-in</label>
+        <div class="ctl"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><input type="date" id="ci" required></div>
+      </div>
+      <div class="field">
+        <label for="co">Check-out</label>
+        <div class="ctl"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><input type="date" id="co" required></div>
+      </div>
+      <div class="field">
+        <label for="st">Stay</label>
+        <div class="ctl"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 20h18M5 20V9l7-5 7 5v11"/></svg>
+          <select id="st"><option>Retro caravan</option><option>New caravan</option><option>Camping site</option></select></div>
+      </div>
+      <div class="field">
+        <label for="gu">Guests</label>
+        <div class="ctl"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 4.5a3 3 0 0 1 0 6M21 20c0-2.6-1.6-4.9-4-5.7"/></svg>
+          <select id="gu"><option>1 guest</option><option selected>2 guests</option><option>3 guests</option><option>4 guests</option></select></div>
+      </div>
+      <button class="btn" type="submit">Check availability</button>
+    </form>
+    <p class="book-note" id="bookNote">Choose your stay and dates and we'll open an email to Simon with your request, or call <a href="tel:+64210235787">+64 21 0235 7877</a>. Check-in 2pm–8pm, check-out by 11am.</p>
+    <div class="book-split">
+      <a class="card" href="#booking"><div class="ph" data-ph="Photo: the retro caravan"><img src="/img/caravan-960.jpg" alt="The retro caravan" loading="lazy" width="960" height="640"></div><div class="meta"><div><b style="font-weight:500">Glamping caravans</b><small>Sleeps 2 | Wood-fired heater | Solar</small></div><span class="go"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div></a>
+      <a class="card" href="#faq"><div class="ph" data-ph="Photo: the camping sites"><img src="/img/camping-960.jpg" alt="The camping sites" loading="lazy" width="960" height="640"></div><div class="meta"><div><b style="font-weight:500">Camping sites</b><small>Outdoor shower | Compost toilet | Picnic area</small></div><span class="go"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq" aria-labelledby="faq-title">
+  <div class="wrap faq-grid">
+    <div class="rv">
+      <p class="eyebrow">Guest questions</p>
+      <h2 class="big" id="faq-title">Good to know<br>before you stay</h2>
+      <p class="lead" style="margin-top:20px">Honest answers to the questions guests ask most. Anything else, Simon is happy to help.</p>
+    </div>
+    <div class="faq-list rv">
+        <details><summary>Is it really off-grid?</summary><p>Yes, and that's the point. Power comes from solar, there's a compost toilet and an outdoor shower, and there's no Wi-Fi or TV, though mobile reception is available. It's genuine glamping for people who want to slow down and be outdoors.</p></details>
+        <details><summary>What are the check-in and check-out times?</summary><p>Check-in is from 2pm to 8pm and check-out is from 9am to 11am. If you're arriving late, please let Simon know your arrival time in advance so everything is ready for you.</p></details>
+        <details><summary>How far is it from Kerikeri?</summary><p>About a 10-minute drive along rural roads. Bay of Islands Airport is 6 km away, and Paihia and the Waitangi Treaty Grounds are around 25 km.</p></details>
+        <details><summary>Can I cook?</summary><p>There's an outdoor dining area with a barbecue, a fridge and tea and coffee making facilities, plus a picnic area in the grounds.</p></details>
+        <details><summary>Can I bring my dog?</summary><p>Pets are welcome on request, so just mention it when you ask about your dates.</p></details>
+        <details><summary>Are children welcome?</summary><p>Yes, children of any age are welcome. There are no cots or extra beds, so please check the setup with Simon when you enquire.</p></details>
+        <details><summary>Can I book a massage during my stay?</summary><p>Yes. Nadége runs Healing Touch massage from her studio on the property. Mention it in your enquiry and she'll be in touch.</p></details>
+        <details><summary>How do I book?</summary><p>Choose your stay and dates in the Booking section above and tap “Check availability”. It opens an email to Simon with your request. You can also call him on +64 21 0235 7877.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="location" aria-labelledby="loc-title" style="background:var(--mist)">
+  <div class="wrap loc">
+    <div class="rv">
+      <p class="eyebrow">Location</p>
+      <h2 class="big" id="loc-title">Waimate North,<br>near Kerikeri</h2>
+      <p class="lead" style="margin-top:20px">852 Waimate North Road sits in quiet rolling countryside, a scenic ten-minute drive along rural roads from Kerikeri and central to the whole Far North.</p>
+      <ul class="loc-list">
+        <li><span>Address</span><span>852 Waimate North Road, Kerikeri 0293</span></li>
+        <li><span>Kerikeri</span><span>About 10 minutes by car</span></li>
+        <li><span>Bay of Islands Airport</span><span>6 km</span></li>
+        <li><span>Kemp House &amp; Stone Store</span><span>14 km</span></li>
+        <li><span>Paihia &amp; Waitangi</span><span>About 25 km</span></li>
+      </ul>
+      <a class="btn ghost" style="margin-top:28px" href="https://www.google.com/maps/search/?api=1&query=-35.29882,173.89234" target="_blank" rel="noopener">Get directions</a>
+    </div>
+    <div class="map rv">
+      <iframe title="Map showing Down to Earth NZ, 852 Waimate North Road, Kerikeri" src="https://maps.google.com/maps?q=-35.29882,173.89234&z=13&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="contact" aria-labelledby="contact-title">
+  <div class="wrap c-grid">
+    <div>
+      <p class="eyebrow" style="color:var(--sky-300)">Get in touch</p>
+      <h2 class="big" id="contact-title">Your off-grid<br>escape awaits</h2>
+      <p class="lead" style="margin-top:20px">Questions about dates, the stays or things to do nearby? Simon is happy to help.</p>
+      <a href="#booking" class="btn light" style="margin-top:20px">Book your stay</a>
+    </div>
+    <div class="c-list">
+      <a class="c-item" href="mailto:dtearthnz@gmail.com"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><div><small>EMAIL</small><span>dtearthnz@gmail.com</span></div></a>
+      <a class="c-item" href="tel:+64210235787"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><div><small>PHONE</small><span>+64 21 0235 7877</span></div></a>
+      <a class="c-item" href="https://www.google.com/maps/search/?api=1&query=-35.29882,173.89234" target="_blank" rel="noopener"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><small>ADDRESS</small><span>852 Waimate North Road, Kerikeri, NZ</span></div></a>
+      <a class="c-item" href="https://www.facebook.com/downtoearthnz/" target="_blank" rel="noopener"><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v7h4v-7h3l.5-4h-3.5V9c0-.6.4-1 1-1z"/></svg></span><div><small>FACEBOOK</small><span>Down to Earth NZ</span></div></a>
+    </div>
+  </div>
+  <div class="foot"><div class="wrap"><span>© <span id="yr">2026</span> Down to Earth NZ · Waimate North, Kerikeri</span><a href="#top">Back to top ↑</a></div></div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button aria-label="Close photo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button><img alt=""></div>
+
+<canvas id="flies" aria-hidden="true"></canvas>
+
+<!-- AI CHAT ASSISTANT -->
+<button class="chat-fab" id="chatFab" aria-controls="chat" aria-expanded="false"><span class="dot"></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg><span class="lbl">Ask Down to Earth</span></button>
+<div class="chat" id="chat" role="dialog" aria-label="Down to Earth assistant">
+  <div class="chat-head">
+    <span class="av"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c1.8 3.4 6 5.6 6 10.4A6 6 0 0 1 6 12.4C6 7.6 10.2 5.4 12 2z"/></svg></span>
+    <div><b>Down to Earth Assistant</b><small>AI helper · usually replies instantly</small></div>
+    <button id="chatClose" aria-label="Close chat"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="chat-body" id="chatBody" aria-live="polite"></div>
+  <div class="chips" id="chips">
+    <button>Is it really off-grid?</button><button>How do I book?</button><button>Check-in times?</button><button>Can I bring my dog?</button>
+  </div>
+  <form class="chat-form" id="chatForm">
+    <input id="chatInput" type="text" placeholder="Ask about your stay…" autocomplete="off" aria-label="Your message" maxlength="500">
+    <button type="submit" aria-label="Send"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </form>
+</div>
+
+<script>
+(()=>{
+document.getElementById('yr').textContent=new Date().getFullYear();
+// menu
+const body=document.body,mb=document.querySelector('.menu-btn');
+mb.addEventListener('click',()=>{const o=body.classList.toggle('menu-open');mb.setAttribute('aria-expanded',o);document.documentElement.style.overflow=o?'hidden':''});
+document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>{body.classList.remove('menu-open');mb.setAttribute('aria-expanded',false);document.documentElement.style.overflow=''}));
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// carousel
+const tr=document.getElementById('track');
+document.querySelectorAll('.arrow').forEach(b=>b.addEventListener('click',()=>{const c=tr.querySelector('.card');tr.scrollBy({left:(c.offsetWidth+24)*+b.dataset.dir,behavior:'smooth'})}));
+// lightbox
+const lb=document.getElementById('lb'),li=lb.querySelector('img');
+document.querySelectorAll('.gallery button').forEach(b=>b.addEventListener('click',()=>{li.src=b.dataset.full;li.alt=b.querySelector('img').alt;lb.classList.add('open')}));
+const closeLb=()=>lb.classList.remove('open');
+lb.addEventListener('click',e=>{if(e.target!==li)closeLb()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeLb();closeChat()}});
+// booking
+const ci=document.getElementById('ci'),co=document.getElementById('co'),today=new Date().toISOString().slice(0,10);
+ci.min=today;co.min=today;
+ci.addEventListener('change',()=>{co.min=ci.value||today;if(co.value&&co.value<=ci.value)co.value=''});
+document.getElementById('bookForm').addEventListener('submit',e=>{
+  e.preventDefault();const note=document.getElementById('bookNote');
+  if(!ci.value||!co.value){note.innerHTML='Please choose both a check-in and a check-out date.';note.style.color='#A4462A';return}
+  if(co.value<=ci.value){note.innerHTML='Check-out needs to be after check-in.';note.style.color='#A4462A';return}
+  const f=d=>new Date(d+'T00:00').toLocaleDateString('en-NZ',{weekday:'short',day:'numeric',month:'short',year:'numeric'});
+  const g=document.getElementById('gu').value;
+  const sub=`Stay enquiry: ${f(ci.value)} to ${f(co.value)}`;
+  const s=document.getElementById('st').value;
+  const msg=`Hi Simon,\n\nI'd love to stay at Down to Earth.\n\nStay: ${s}\nCheck-in: ${f(ci.value)}\nCheck-out: ${f(co.value)}\nGuests: ${g}\nEstimated arrival time: \n\nIs this available for these dates?\n\nThank you,\n`;
+  note.style.color='';note.innerHTML='Opening your email app… If nothing happens, email <a href="mailto:dtearthnz@gmail.com">dtearthnz@gmail.com</a> or call <a href="tel:+64210235787">+64 21 0235 7877</a>.';
+  location.href=`mailto:dtearthnz@gmail.com?subject=${encodeURIComponent(sub)}&body=${encodeURIComponent(msg)}`;
+});
+
+// ---- AI chat ----
+const chat=document.getElementById('chat'),fab=document.getElementById('chatFab'),cb=document.getElementById('chatBody'),form=document.getElementById('chatForm'),inp=document.getElementById('chatInput'),chips=document.getElementById('chips');
+const history=[];let busy=false,started=false;
+function openChat(){chat.classList.add('open');body.classList.add('chat-open');fab.setAttribute('aria-expanded',true);if(!started){started=true;add('bot',"Kia ora! I'm the Down to Earth assistant. Ask me anything about the caravans, camping, the wood-fired bath, booking, or exploring the Far North.")}setTimeout(()=>inp.focus(),200)}
+function closeChat(){chat.classList.remove('open');body.classList.remove('chat-open');fab.setAttribute('aria-expanded',false)}
+fab.addEventListener('click',()=>chat.classList.contains('open')?closeChat():openChat());
+document.getElementById('chatClose').addEventListener('click',closeChat);
+function esc(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function linkify(s){return esc(s).replace(/(dtearthnz@gmail\.com)/g,'<a href="mailto:$1">$1</a>').replace(/(\+64 ?21 ?0235 ?7877)/g,'<a href="tel:+64210235787">$1</a>').replace(/\*\*(.+?)\*\*/g,'<b>$1</b>')}
+function add(who,text){const d=document.createElement('div');d.className='msg '+who;d.innerHTML=who==='bot'?linkify(text):esc(text);cb.appendChild(d);cb.scrollTop=cb.scrollHeight;return d}
+const KB=[
+ [/price|cost|rate|how much|nightly|\$/i,"For current rates and availability, please contact Simon at dtearthnz@gmail.com or +64 21 0235 7877, or use the Booking section on this page to request your dates."],
+ [/book|availab|reserve|dates?/i,"To book, scroll to the **Booking** section, choose your stay and dates and tap “Check availability”. It opens an email to Simon with your request. You can also call +64 21 0235 7877."],
+ [/off.?grid|power|solar|toilet|shower|wifi|wi-fi|internet|tv|reception/i,"It's genuine off-grid glamping: solar power, a compost toilet and an outdoor shower. There's no Wi-Fi or TV, but mobile reception is available."],
+ [/check.?in|check.?out|arriv|late|time|key/i,"Check-in is 2pm to 8pm and check-out is 9am to 11am. If you're arriving late, please let Simon know your arrival time in advance at dtearthnz@gmail.com or +64 21 0235 7877."],
+ [/pet|dog|cat/i,"Pets are welcome on request. Just mention your dog when you ask about your dates."],
+ [/kid|child|famil|cot/i,"Children of any age are welcome. There are no cots or extra beds, so please check the setup with Simon when you enquire."],
+ [/massage|healing|spa|nad/i,"Nadége runs Healing Touch massage from her studio on the property. Mention it in your enquiry and she'll be in touch."],
+ [/bath|tub|hot/i,"Your own wood-fired bathtub sits on the edge of a mature olive grove, perfect under the stars. Guests often say it's the highlight of their stay."],
+ [/where|address|location|map|direction|far|kerikeri|airport/i,"Down to Earth is at 852 Waimate North Road, about 10 minutes' drive from Kerikeri. Bay of Islands Airport is 6 km away, and Paihia and Waitangi are around 25 km."],
+ [/cook|kitchen|fridge|bbq|barbecue|food/i,"There's an outdoor dining area with a barbecue, a fridge and tea and coffee making facilities, plus a picnic area in the grounds."],
+ [/park|car/i,"Yes, there's free parking on site."],
+ [/caravan|camp|tent|stay|sleep|bed|how many/i,"You can choose the restored 1960 retro caravan with its wood-fired heater, the new caravan, or a camping site. The caravans suit two guests, and a safari tent is coming soon."],
+ [/do|see|activit|beach|walk|tour/i,"You're central to the whole Far North: Kerikeri's Stone Store and Kemp House, Haruru Falls, Paihia and the Waitangi Treaty Grounds are all an easy drive away. There's also a lake about 50 m from the property."],
+ [/contact|email|phone|call|facebook/i,"You can reach Simon at dtearthnz@gmail.com or +64 21 0235 7877, or find Down to Earth NZ on Facebook."],
+ [/hi|hello|kia ora|hey/i,"Hello! How can I help with your stay at Down to Earth?"]
+];
+function local(q){for(const [r,a] of KB)if(r.test(q))return a;return "I'm not sure about that one. Simon can help directly at dtearthnz@gmail.com or +64 21 0235 7877."}
+async function send(text){
+  text=text.trim();if(!text||busy)return;busy=true;chips.style.display='none';
+  add('me',text);history.push({role:'user',content:text});inp.value='';
+  const t=add('bot','');t.innerHTML='<span class="typing"><i></i><i></i><i></i></span>';
+  const btn=form.querySelector('button');btn.disabled=true;
+  let reply;
+  try{
+    const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),20000);
+    const r=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:history.slice(-12)}),signal:ctl.signal});
+    clearTimeout(to);
+    if(!r.ok)throw 0;const j=await r.json();reply=(j.reply||'').trim();if(!reply)throw 0;
+  }catch(e){reply=local(text)}
+  t.innerHTML=linkify(reply);history.push({role:'assistant',content:reply});cb.scrollTop=cb.scrollHeight;
+  busy=false;btn.disabled=false;
+}
+form.addEventListener('submit',e=>{e.preventDefault();send(inp.value)});
+// ---- Fireflies ----
+(()=>{
+  const c=document.getElementById('flies');if(!c)return;
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){c.remove();return}
+  const x=c.getContext('2d');let W,H,dpr,flies=[],raf;
+  function size(){dpr=Math.min(window.devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);
+    const n=Math.round(Math.min(40,Math.max(14,W*H/40000)));while(flies.length<n)flies.push(mk());flies.length=n}
+  function mk(){return{x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.6+1,a:Math.random()*Math.PI*2,s:0.15+Math.random()*0.35,ph:Math.random()*Math.PI*2,ps:0.01+Math.random()*0.02}}
+  function draw(){x.clearRect(0,0,W,H);
+    for(const f of flies){f.a+=(Math.random()-.5)*0.2;f.x+=Math.cos(f.a)*f.s;f.y+=Math.sin(f.a)*f.s-0.05;f.ph+=f.ps;
+      if(f.x<-10)f.x=W+10;if(f.x>W+10)f.x=-10;if(f.y<-10)f.y=H+10;if(f.y>H+10)f.y=-10;
+      const g=(Math.sin(f.ph)+1)/2;x.beginPath();x.arc(f.x,f.y,f.r,0,Math.PI*2);
+      x.fillStyle=`rgba(214,190,92,${0.25+g*0.55})`;x.shadowColor='rgba(214,190,92,.8)';x.shadowBlur=6+g*8;x.fill()}
+    raf=requestAnimationFrame(draw)}
+  size();addEventListener('resize',size);
+  document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(raf)}else{raf=requestAnimationFrame(draw)}});
+  raf=requestAnimationFrame(draw);
+})();
+// ---- Photo placeholders ----
+document.querySelectorAll('img').forEach(im=>{const box=im.closest('[data-ph]');if(!box)return;
+  const miss=()=>{im.style.display='none';box.classList.add('ph-empty')};
+  if(im.complete&&im.naturalWidth===0)miss();else im.addEventListener('error',miss)});
+
+chips.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>send(b.textContent)));
+})();
+</script>
+</body>
+</html>
