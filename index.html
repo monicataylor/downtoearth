@@ -236,6 +236,32 @@ section{scroll-margin-top:72px}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
 
 
+
+/* WHAT YOU GET */
+.inc-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.inc-grid li{background:var(--mist);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px 22px 64px;position:relative;display:flex;flex-direction:column;gap:4px}
+.inc-grid li::before{content:"";position:absolute;left:22px;top:24px;width:28px;height:28px;border-radius:50%;background:var(--sky-100) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-4.8' fill='none' stroke='%234B6A35' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
+.inc-grid b{font:500 18px/1.3 var(--head);color:var(--ink)}
+.inc-grid span{font-size:14px;color:var(--ink-2)}
+@media (max-width:1024px){.inc-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.inc-grid{grid-template-columns:1fr}}
+
+/* PRICES */
+.prices{background:var(--mist)}
+.price-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.price-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(26px,3vw,40px);display:flex;flex-direction:column;gap:22px}
+.price-card h3{font:400 clamp(24px,2.4vw,32px)/1.15 var(--head);text-transform:uppercase}
+.price-rows{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.price-rows div{display:flex;flex-direction:column;gap:2px}
+.price-rows small{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+.price-rows b{font:400 clamp(30px,3.4vw,44px)/1.1 var(--head);color:var(--sky-700)}
+.price-rows span{font-size:14px;color:var(--ink-2)}
+.price-card .btn{align-self:flex-start;margin-top:auto}
+.price-card.feature{background:var(--sky-700);border-color:var(--sky-700);color:#fff}
+.price-card.feature small,.price-card.feature span,.price-note{color:rgba(255,255,255,.85)}
+.price-card.feature b{color:#fff}
+.price-note{margin:0;font-size:15px}
+@media (max-width:860px){.price-grid{grid-template-columns:1fr}}
 /* PHOTO PLACEHOLDERS (shown until real photos are added to /img) */
 .ph-empty{background:linear-gradient(145deg,#DDE3CA 0%,#B9C79B 55%,#7E9B57 100%)!important;position:relative}
 .ph-empty::before{content:attr(data-ph);position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:max-content;max-width:80%;text-align:center;font:500 13px/1.4 var(--body);letter-spacing:.06em;text-transform:uppercase;color:#fff;background:rgba(35,43,30,.38);padding:10px 16px;border-radius:999px;z-index:1}
@@ -316,7 +342,7 @@ section{scroll-margin-top:72px}
 @media (max-width:860px){.faq-grid{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Campground", "name": "Down to Earth NZ", "description": "An off-grid glamping retreat in Waimate North, near Kerikeri: a restored retro caravan, camping sites and a private wood-fired outdoor bath.", "url": "https://downtoearth.vercel.app/", "telephone": "+64 21 0235 7877", "email": "dtearthnz@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "852 Waimate North Road", "addressLocality": "Kerikeri", "postalCode": "0293", "addressRegion": "Northland", "addressCountry": "NZ"}, "geo": {"@type": "GeoCoordinates", "latitude": -35.29882, "longitude": 173.89234}, "checkinTime": "14:00", "checkoutTime": "11:00", "petsAllowed": true, "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "Wood-fired outdoor bath", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Solar power", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Barbecue", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Free parking", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Picnic area", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Massage", "value": true}], "sameAs": ["https://www.facebook.com/downtoearthnz/"]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it really off-grid?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, and that's the point. Power comes from solar, there's a compost toilet and an outdoor shower, and there's no Wi-Fi or TV, though mobile reception is available. It's genuine glamping for people who want to slow down and be outdoors."}}, {"@type": "Question", "name": "What are the check-in and check-out times?", "acceptedAnswer": {"@type": "Answer", "text": "Check-in is from 2pm to 8pm and check-out is from 9am to 11am. If you're arriving late, please let Simon know your arrival time in advance so everything is ready for you."}}, {"@type": "Question", "name": "How far is it from Kerikeri?", "acceptedAnswer": {"@type": "Answer", "text": "About a 10-minute drive along rural roads. Bay of Islands Airport is 6 km away, and Paihia and the Waitangi Treaty Grounds are around 25 km."}}, {"@type": "Question", "name": "Can I cook?", "acceptedAnswer": {"@type": "Answer", "text": "There's an outdoor dining area with a barbecue, a fridge and tea and coffee making facilities, plus a picnic area in the grounds."}}, {"@type": "Question", "name": "Can I bring my dog?", "acceptedAnswer": {"@type": "Answer", "text": "Pets are welcome on request, so just mention it when you ask about your dates."}}, {"@type": "Question", "name": "Are children welcome?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, children of any age are welcome. There are no cots or extra beds, so please check the setup with Simon when you enquire."}}, {"@type": "Question", "name": "Can I book a massage during my stay?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Nadége runs Healing Touch massage from her studio on the property. Mention it in your enquiry and she'll be in touch."}}, {"@type": "Question", "name": "How do I book?", "acceptedAnswer": {"@type": "Answer", "text": "Choose your stay and dates in the Booking section above and tap \"Check availability\". It opens an email to Simon with your request. You can also call him on +64 21 0235 7877."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it really off-grid?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, and that's the point. Power comes from solar, there are compost toilets and warm showers, and Wi-Fi is included if you need to stay connected. It's genuine glamping for people who want to slow down and be outdoors."}}, {"@type": "Question", "name": "What are the check-in and check-out times?", "acceptedAnswer": {"@type": "Answer", "text": "Check-in is from 2pm to 8pm and check-out is from 9am to 11am. If you're arriving late, please let Simon know your arrival time in advance so everything is ready for you."}}, {"@type": "Question", "name": "How far is it from Kerikeri?", "acceptedAnswer": {"@type": "Answer", "text": "About a 10-minute drive along rural roads. Bay of Islands Airport is 6 km away, and Paihia and the Waitangi Treaty Grounds are around 25 km."}}, {"@type": "Question", "name": "Can I cook?", "acceptedAnswer": {"@type": "Answer", "text": "There's an outdoor dining area with a barbecue, a fridge and tea and coffee making facilities, plus organic kitchen products. Organic eggs, veggies and fruit from the property are also available for a little extra."}}, {"@type": "Question", "name": "Can I bring my dog?", "acceptedAnswer": {"@type": "Answer", "text": "Pets are welcome on request, so just mention it when you ask about your dates."}}, {"@type": "Question", "name": "Are children welcome?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, children of any age are welcome. There are no cots or extra beds, so please check the setup with Simon when you enquire."}}, {"@type": "Question", "name": "Can I book a massage during my stay?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Nadége runs Healing Touch massage from her studio on the property. Mention it in your enquiry and she'll be in touch."}}, {"@type": "Question", "name": "How do I book?", "acceptedAnswer": {"@type": "Answer", "text": "Choose your stay and dates in the Booking section above and tap \"Check availability\". It opens an email to Simon with your request. You can also call him on +64 21 0235 7877."}}]}</script>
 </head>
 <body>
 
@@ -330,7 +356,8 @@ section{scroll-margin-top:72px}
     <ul class="nav-links" id="menu">
       <li><a href="#stay">The retreat</a></li>
       <li><a href="#spaces">Spaces</a></li>
-      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#included">What you get</a></li>
+      <li><a href="#prices">Prices</a></li>
       <li><a href="#faq">Questions</a></li>
       <li><a href="#location">Location</a></li>
       <li><a href="#booking" class="btn">Book your stay</a></li>
@@ -380,7 +407,7 @@ section{scroll-margin-top:72px}
       <p class="eyebrow">The retreat</p>
       <h2 class="big" id="about-title">Simple living,<br>done properly</h2>
       <p class="lead" style="margin-top:22px">Down to Earth is a small off-grid retreat for people who want the real thing: fresh air, birdsong, a wood-fired bath and a sky full of stars, rather than another hotel room.</p>
-      <p>The heart of it is a lovingly restored 1960 retro caravan, privately nestled under a tōtara tree with a wood-fired heater, fridge and solar power. Nearby, your own wood-fired bathtub sits on the edge of a mature olive grove. It's genuine glamping, with a compost toilet and an outdoor shower, so if that sounds like your kind of escape, you'll love it here.</p>
+      <p>The heart of it is a lovingly restored 1960 retro caravan, privately nestled under a tōtara tree with a wood-fired heater, fridge and solar power. Nearby, your own wood-fired bathtub sits on the edge of a mature olive grove. It's genuine glamping, with compost toilets and warm showers, so if that sounds like your kind of escape, you'll love it here.</p>
       <ul class="ticks">
         <li>Restored 1960 retro caravan</li>
         <li>Wood-fired heater &amp; fridge</li>
@@ -415,6 +442,29 @@ section{scroll-margin-top:72px}
     <a class="card" href="#booking"><div class="ph" data-ph="Photo: wood-fired bath"><img src="/img/bath-960.jpg" alt="The wood-fired bath" loading="lazy" width="960" height="1200"></div><div class="meta"><div><h3>Wood-fired Bath</h3><small>Under the stars · Olive grove</small></div><span class="go"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div></a>
     <a class="card" href="#booking"><div class="ph" data-ph="Photo: massage studio"><img src="/img/massage-960.jpg" alt="The massage studio" loading="lazy" width="960" height="1200"></div><div class="meta"><div><h3>Healing Touch Massage</h3><small>With Nadége · On site</small></div><span class="go"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div></a>
     <a class="card" href="#booking"><div class="ph" data-ph="Photo: safari tent spot"><img src="/img/safari-tent-960.jpg" alt="The safari tent spot" loading="lazy" width="960" height="1200"></div><div class="meta"><div><h3>Safari Tent</h3><small>Coming soon · Landscaped spot</small></div><span class="go"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div></a>
+  </div>
+</section>
+
+<section class="sec" id="included" aria-labelledby="inc-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">What you get</p><h2 class="big" id="inc-title">Everything<br>included</h2></div>
+      <p class="lead" style="margin:0;max-width:38ch">The little things that make a stay at Down to Earth feel like a real escape.</p>
+    </div>
+    <ul class="inc-grid">
+      <li class="rv"><b>Ancient forest streams &amp; ponds</b><span>Incredible nature right on your doorstep</span></li>
+      <li class="rv"><b>Sunrise &amp; sunset views</b><span>Wake up and wind down to amazing skies</span></li>
+      <li class="rv"><b>BBQs &amp; camp fires</b><span>Evenings outdoors around the fire</span></li>
+      <li class="rv"><b>Hammocks</b><span>Slow afternoons in the shade</span></li>
+      <li class="rv"><b>Yoga deck</b><span>Space to stretch and breathe</span></li>
+      <li class="rv"><b>Volleyball &amp; badminton court</b><span>Games for the whole group</span></li>
+      <li class="rv"><b>Cows that love a pat</b><span>Friendly locals in the paddock</span></li>
+      <li class="rv"><b>Organic kitchen &amp; bathroom products</b><span>Natural products, ready for you</span></li>
+      <li class="rv"><b>Organic eggs, veggies &amp; fruit</b><span>Fresh from the property, for a little extra</span></li>
+      <li class="rv"><b>Compost toilets &amp; warm showers</b><span>Simple, eco-friendly facilities</span></li>
+      <li class="rv"><b>Wi-Fi included</b><span>Stay connected when you want to</span></li>
+      <li class="rv"><b>Private camping</b><span>Your own space, away from the crowds</span></li>
+    </ul>
   </div>
 </section>
 
@@ -471,6 +521,33 @@ section{scroll-margin-top:72px}
   </div>
 </section>
 
+<section class="sec prices" id="prices" aria-labelledby="price-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">Prices</p><h2 class="big" id="price-title">Simple,<br>honest rates</h2></div>
+      <p class="lead" style="margin:0;max-width:38ch">Camp in the Waimate North Valley, Kerikeri. All prices in New Zealand dollars.</p>
+    </div>
+    <div class="price-grid">
+      <article class="price-card rv">
+        <h3>Campervan or tent</h3>
+        <div class="price-rows">
+          <div><small>Off season</small><b>NZ$20</b><span>per night</span></div>
+          <div><small>High season · 15 Dec – 15 Feb</small><b>NZ$25</b><span>per night</span></div>
+        </div>
+        <a href="#booking" class="btn ghost">Book a site</a>
+      </article>
+      <article class="price-card feature rv">
+        <h3>Rent a caravan</h3>
+        <div class="price-rows">
+          <div><small>For 2 people</small><b>From NZ$200</b><span>per night</span></div>
+        </div>
+        <p class="price-note">Long-term rates available.</p>
+        <a href="#booking" class="btn light">Book a caravan</a>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section class="sec" id="booking" aria-labelledby="book-title">
   <div class="wrap">
     <p class="eyebrow">Plan your stay</p>
@@ -487,7 +564,7 @@ section{scroll-margin-top:72px}
       <div class="field">
         <label for="st">Stay</label>
         <div class="ctl"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 20h18M5 20V9l7-5 7 5v11"/></svg>
-          <select id="st"><option>Retro caravan</option><option>New caravan</option><option>Camping site</option></select></div>
+          <select id="st"><option>Caravan (for 2)</option><option>Campervan site</option><option>Tent site</option></select></div>
       </div>
       <div class="field">
         <label for="gu">Guests</label>
@@ -499,7 +576,7 @@ section{scroll-margin-top:72px}
     <p class="book-note" id="bookNote">Choose your stay and dates and we'll open an email to Simon with your request, or call <a href="tel:+64210235787">+64 21 0235 7877</a>. Check-in 2pm–8pm, check-out by 11am.</p>
     <div class="book-split">
       <a class="card" href="#booking"><div class="ph" data-ph="Photo: the retro caravan"><img src="/img/caravan-960.jpg" alt="The retro caravan" loading="lazy" width="960" height="640"></div><div class="meta"><div><b style="font-weight:500">Glamping caravans</b><small>Sleeps 2 | Wood-fired heater | Solar</small></div><span class="go"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div></a>
-      <a class="card" href="#faq"><div class="ph" data-ph="Photo: the camping sites"><img src="/img/camping-960.jpg" alt="The camping sites" loading="lazy" width="960" height="640"></div><div class="meta"><div><b style="font-weight:500">Camping sites</b><small>Outdoor shower | Compost toilet | Picnic area</small></div><span class="go"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div></a>
+      <a class="card" href="#faq"><div class="ph" data-ph="Photo: the camping sites"><img src="/img/camping-960.jpg" alt="The camping sites" loading="lazy" width="960" height="640"></div><div class="meta"><div><b style="font-weight:500">Camping sites</b><small>Private camping | Warm showers | Compost toilets</small></div><span class="go"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div></a>
     </div>
   </div>
 </section>
@@ -512,10 +589,10 @@ section{scroll-margin-top:72px}
       <p class="lead" style="margin-top:20px">Honest answers to the questions guests ask most. Anything else, Simon is happy to help.</p>
     </div>
     <div class="faq-list rv">
-        <details><summary>Is it really off-grid?</summary><p>Yes, and that's the point. Power comes from solar, there's a compost toilet and an outdoor shower, and there's no Wi-Fi or TV, though mobile reception is available. It's genuine glamping for people who want to slow down and be outdoors.</p></details>
+        <details><summary>Is it really off-grid?</summary><p>Yes, and that's the point. Power comes from solar, there are compost toilets and warm showers, and Wi-Fi is included if you need to stay connected. It's genuine glamping for people who want to slow down and be outdoors.</p></details>
         <details><summary>What are the check-in and check-out times?</summary><p>Check-in is from 2pm to 8pm and check-out is from 9am to 11am. If you're arriving late, please let Simon know your arrival time in advance so everything is ready for you.</p></details>
         <details><summary>How far is it from Kerikeri?</summary><p>About a 10-minute drive along rural roads. Bay of Islands Airport is 6 km away, and Paihia and the Waitangi Treaty Grounds are around 25 km.</p></details>
-        <details><summary>Can I cook?</summary><p>There's an outdoor dining area with a barbecue, a fridge and tea and coffee making facilities, plus a picnic area in the grounds.</p></details>
+        <details><summary>Can I cook?</summary><p>There's an outdoor dining area with a barbecue, a fridge and tea and coffee making facilities, plus organic kitchen products. Organic eggs, veggies and fruit from the property are also available for a little extra.</p></details>
         <details><summary>Can I bring my dog?</summary><p>Pets are welcome on request, so just mention it when you ask about your dates.</p></details>
         <details><summary>Are children welcome?</summary><p>Yes, children of any age are welcome. There are no cots or extra beds, so please check the setup with Simon when you enquire.</p></details>
         <details><summary>Can I book a massage during my stay?</summary><p>Yes. Nadége runs Healing Touch massage from her studio on the property. Mention it in your enquiry and she'll be in touch.</p></details>
@@ -633,16 +710,17 @@ function esc(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;
 function linkify(s){return esc(s).replace(/(dtearthnz@gmail\.com)/g,'<a href="mailto:$1">$1</a>').replace(/(\+64 ?21 ?0235 ?7877)/g,'<a href="tel:+64210235787">$1</a>').replace(/\*\*(.+?)\*\*/g,'<b>$1</b>')}
 function add(who,text){const d=document.createElement('div');d.className='msg '+who;d.innerHTML=who==='bot'?linkify(text):esc(text);cb.appendChild(d);cb.scrollTop=cb.scrollHeight;return d}
 const KB=[
- [/price|cost|rate|how much|nightly|\$/i,"For current rates and availability, please contact Simon at dtearthnz@gmail.com or +64 21 0235 7877, or use the Booking section on this page to request your dates."],
+ [/price|cost|rate|how much|nightly|\$/i,"Campervan or tent sites are NZ$20 a night in the off season and NZ$25 a night in high season (15 Dec to 15 Feb). Renting a caravan starts from NZ$200 a night for 2 people, and long-term rates are available. Use the Booking section to request your dates."],
  [/book|availab|reserve|dates?/i,"To book, scroll to the **Booking** section, choose your stay and dates and tap “Check availability”. It opens an email to Simon with your request. You can also call +64 21 0235 7877."],
- [/off.?grid|power|solar|toilet|shower|wifi|wi-fi|internet|tv|reception/i,"It's genuine off-grid glamping: solar power, a compost toilet and an outdoor shower. There's no Wi-Fi or TV, but mobile reception is available."],
+ [/off.?grid|power|solar|toilet|shower|wifi|wi-fi|internet|reception/i,"It's genuine off-grid glamping: solar power, compost toilets and warm showers. Wi-Fi is included."],
  [/check.?in|check.?out|arriv|late|time|key/i,"Check-in is 2pm to 8pm and check-out is 9am to 11am. If you're arriving late, please let Simon know your arrival time in advance at dtearthnz@gmail.com or +64 21 0235 7877."],
+ [/include|amenit|what.*(get|have|offer)|hammock|yoga|volleyball|badminton|fire|cow|organic|egg/i,"You get ancient forest streams and ponds, sunrise and sunset views, BBQs and camp fires, hammocks, a yoga deck, a volleyball and badminton court, cows that love a pat, organic kitchen and bathroom products, and Wi-Fi. Organic eggs, veggies and fruit are available for a little extra."],
  [/pet|dog|cat/i,"Pets are welcome on request. Just mention your dog when you ask about your dates."],
  [/kid|child|famil|cot/i,"Children of any age are welcome. There are no cots or extra beds, so please check the setup with Simon when you enquire."],
  [/massage|healing|spa|nad/i,"Nadége runs Healing Touch massage from her studio on the property. Mention it in your enquiry and she'll be in touch."],
  [/bath|tub|hot/i,"Your own wood-fired bathtub sits on the edge of a mature olive grove, perfect under the stars. Guests often say it's the highlight of their stay."],
  [/where|address|location|map|direction|far|kerikeri|airport/i,"Down to Earth is at 852 Waimate North Road, about 10 minutes' drive from Kerikeri. Bay of Islands Airport is 6 km away, and Paihia and Waitangi are around 25 km."],
- [/cook|kitchen|fridge|bbq|barbecue|food/i,"There's an outdoor dining area with a barbecue, a fridge and tea and coffee making facilities, plus a picnic area in the grounds."],
+ [/cook|kitchen|fridge|bbq|barbecue|food/i,"There's an outdoor dining area with a barbecue, a fridge and tea and coffee making facilities, plus organic kitchen products. Organic eggs, veggies and fruit from the property are also available for a little extra."],
  [/park|car/i,"Yes, there's free parking on site."],
  [/caravan|camp|tent|stay|sleep|bed|how many/i,"You can choose the restored 1960 retro caravan with its wood-fired heater, the new caravan, or a camping site. The caravans suit two guests, and a safari tent is coming soon."],
  [/do|see|activit|beach|walk|tour/i,"You're central to the whole Far North: Kerikeri's Stone Store and Kemp House, Haruru Falls, Paihia and the Waitangi Treaty Grounds are all an easy drive away. There's also a lake about 50 m from the property."],
